@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 202820cf30e596044b6a26844fc2be1b, type: 3}
+  m_Name: Theme_5_Snake 3
+  m_EditorClassIdentifier: Assembly-CSharp::ThemeData
+  themeName: "\u8584\u8377\u86C7"
+  themeIcon: {fileID: 21300000, guid: 7dcef79562d587946ac669afa7675c23, type: 3}
+  arrowPrefab: {fileID: 2259344479395838616, guid: 4f14be389af89924989b92e728111e22, type: 3}
+  haveDifferentColors: 1
+  colors:
+  - {r: 0.6200, g: 0.7800, b: 0.7200, a: 1}
+  - {r: 0.7800, g: 0.8800, b: 0.8000, a: 1}
+  - {r: 0.4800, g: 0.6400, b: 0.6000, a: 1}
+  - {r: 0.8800, g: 0.8200, b: 0.6600, a: 1}
+  - {r: 0.6000, g: 0.7200, b: 0.6200, a: 1}
+  - {r: 0.7400, g: 0.7000, b: 0.6000, a: 1}
+  skyboxMaterial: {fileID: 2100000, guid: 0d7adee466401d144be8d3e5d34ad803, type: 2}
+  gridIcon: {fileID: -2413806693520163455, guid: 769b40c83c1304c4a84fc6daf55c5e5c, type: 3}
+  background: {fileID: 0}

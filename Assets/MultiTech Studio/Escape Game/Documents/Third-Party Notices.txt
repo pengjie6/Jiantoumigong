@@ -1,0 +1,52 @@
+THIRD‑PARTY NOTICES
+
+This template intentionally avoids bundling third‑party SDK binaries. However, some third‑party assets and code are included for functionality.
+
+Included components and licenses:
+
+1) DOTween
+- Copyright © 2014-2018 Daniele Giardini - Demigiant
+- License: See http://dotween.demigiant.com/license.php
+- Location: Assets/Plugins/Demigiant/DOTween/
+- Notes: Included for smooth animation functionality. Required dependency.
+
+2) Unity TextMesh Pro
+- Copyright © Unity Technologies
+- License: Unity Companion License
+- Notes: Package included via Unity Package Manager.
+
+3) Liberation Sans (TextMesh Pro sample)
+- Copyright © 2012 Red Hat, Inc.
+- License: SIL Open Font License 1.1
+- Location: Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+- License file: Assets/TextMesh Pro/Fonts/"LiberationSans - OFL.txt"
+
+4) Built‑in Arial font
+- Copyright © Monotype Imaging Inc. (distributed via Unity as built‑in resource)
+- License: Provided as part of the Unity Editor/Runtime distribution; not
+  redistributed as a standalone font file in this package.
+
+5) EmojiOne Sprite Set
+- Copyright © EmojiOne (https://www.emojione.com/)
+- Location: Assets/TextMesh Pro/Sprites/EmojiOne.png
+- Attribution file: Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+- Notes: Sample emoji sprites provided by EmojiOne. Please visit their website to view
+  the complete set and review their licensing terms.
+
+6) Google Mobile Ads iOS Native Templates
+- Copyright © 2016 Google Inc. All Rights Reserved
+- Location: Assets/Plugins/iOS/NativeTemplates/
+- Notes: Native iOS template files for Google Mobile Ads integration. These are header
+  and template files only; the actual Google Mobile Ads SDK binaries are NOT included
+  and must be installed separately if AdMob functionality is desired.
+
+Optional/Not Bundled (Conditional Compilation):
+- Google Mobile Ads SDK: Optional integration via conditional compilation (#if MT_ADMOB).
+  SDK binaries must be installed separately from Unity Asset Store or Package Manager.
+- Firebase SDK: Optional integration via conditional compilation (#if MT_FIREBASE).
+  SDK binaries must be installed separately from Unity Asset Store or Package Manager.
+- Unity Ads SDK, AppLovin, ironSource: Not included.
+
+Development Tools (Not Distributed):
+- External editor packages pulled from Git (e.g., com.boxqkrtm.ide.cursor): Development
+  tools only, not included in distribution packages.

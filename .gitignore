@@ -1,0 +1,55 @@
+# ===== Unity 标准忽略 =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity3D 生成的元数据
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Visual Studio / Rider / VS Code 自动生成
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS 生成
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 本项目专属：本地临时/备份产物，不入库 =====
+/Library_old_unity6/
+/Temp_old_unity6/
+/_backup/
+/_preview/
+/_tools/
+/_art/
+/tt-minigame/
+/.workbuddy/
+/import_*.log
