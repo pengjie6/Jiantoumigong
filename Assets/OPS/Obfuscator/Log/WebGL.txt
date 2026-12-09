@@ -76,7 +76,7 @@
 [Info][OPS.OBF][OnProcess_Assets] Process component Analyse Unity Animation Methods
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Iterate components in loaded build scene Assets/MultiTech Studio/Escape Game/Scene/Level Screen.unity.
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 15 Root GameObjects in Scene Assets/MultiTech Studio/Escape Game/Scene/Level Screen.unity
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 1321 Components in Scene Assets/MultiTech Studio/Escape Game/Scene/Level Screen.unity
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 1337 Components in Scene Assets/MultiTech Studio/Escape Game/Scene/Level Screen.unity
 [Info][OPS.OBF][OnAnalyse_Component_Scenes] Process component Analyse Unity Event Component
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Main Camera of type UnityEngine.Transform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Main Camera of type UnityEngine.Camera
@@ -792,12 +792,20 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Diffi Text of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Diffi Text of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Diffi Text of type TMPro.TextMeshProUGUI
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.RectTransform
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.UI.LayoutElement
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.CanvasRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type TMPro.TMP_SubMeshUI
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Levl Bg of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Levl Bg of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Levl Bg of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text_Battle (1) of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text_Battle (1) of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text_Battle (1) of type TMPro.TextMeshProUGUI
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.RectTransform
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.UI.LayoutElement
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.CanvasRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type TMPro.TMP_SubMeshUI
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Button_Battle of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Button_Battle of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Button_Battle of type UnityEngine.UI.Image
@@ -808,6 +816,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text_Battle of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text_Battle of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text_Battle of type TMPro.TextMeshProUGUI
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.RectTransform
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.UI.LayoutElement
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.CanvasRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type TMPro.TMP_SubMeshUI
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in StatusBar_Group of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in StatusBar_Group of type UnityEngine.UI.HorizontalLayoutGroup
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in StatusBar_Group of type UnityEngine.UI.ContentSizeFitter
@@ -853,6 +865,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text (TMP) of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text (TMP) of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text (TMP) of type TMPro.TextMeshProUGUI
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.RectTransform
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.UI.LayoutElement
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type UnityEngine.CanvasRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] of type TMPro.TMP_SubMeshUI
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in AdConfirm of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in AdConfirm of type UnityEngine.Canvas
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in AdConfirm of type UnityEngine.UI.CanvasScaler
@@ -2365,6 +2381,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Diffi Text (1):
   - TMPro.TextMeshProUGUI
 
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.LayoutElement for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - UnityEngine.UI.LayoutElement
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TMP_SubMeshUI for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - TMPro.TMP_SubMeshUI
+
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Levl Bg
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Levl Bg (1):
   - UnityEngine.UI.Image
@@ -2372,6 +2396,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Text_Battle (1)
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text_Battle (1) (1):
   - TMPro.TextMeshProUGUI
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.LayoutElement for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - UnityEngine.UI.LayoutElement
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TMP_SubMeshUI for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - TMPro.TMP_SubMeshUI
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Button_Battle
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Button_Battle (1):
@@ -2388,6 +2420,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Text_Battle
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text_Battle (1):
   - TMPro.TextMeshProUGUI
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.LayoutElement for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - UnityEngine.UI.LayoutElement
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TMP_SubMeshUI for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - TMPro.TMP_SubMeshUI
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.HorizontalLayoutGroup for StatusBar_Group
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for StatusBar_Group (1):
@@ -2464,6 +2504,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Text (TMP)
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (TMP) (1):
   - TMPro.TextMeshProUGUI
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.LayoutElement for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - UnityEngine.UI.LayoutElement
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TMP_SubMeshUI for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1]
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TMP SubMeshUI [DroidSansFallback SDF Material + DroidSansFallback SDF Atlas 1] (1):
+  - TMPro.TMP_SubMeshUI
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.CanvasScaler for AdConfirm
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for AdConfirm (1):
@@ -3309,8 +3357,8 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for AdManager (1):
   - AdManager
 
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 45 Prefabs.
-[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 1315 Components in the prefabs.
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 47 Prefabs.
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found 1330 Components in the prefabs.
 [Info][OPS.OBF][OnAnalyse_Component_Prefabs] Process component Analyse Unity Event Component
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in DebugUIMessageBox of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in DebugUIMessageBox of type UnityEngine.UI.VerticalLayoutGroup
@@ -3375,6 +3423,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in tips of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in tips of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in tips of type UnityEngine.UI.Image
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow Neon of type UnityEngine.Transform
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow Neon of type UnityEngine.LineRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow Neon of type MultiTechStudio.EscapeGame.ArrowLine
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow Neon of type UnityEngine.EdgeCollider2D
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow Neon of type MultiTechStudio.EscapeGame.LineColors
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Head of type UnityEngine.Transform
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Head (1) of type UnityEngine.Transform
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Head (1) of type UnityEngine.SpriteRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Confetti Cannon - Diamonds of type UnityEngine.Transform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Confetti Cannon - Diamonds of type UnityEngine.ParticleSystem
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Confetti Cannon - Diamonds of type UnityEngine.ParticleSystemRenderer
@@ -3518,6 +3574,13 @@
   - OnIncrement
 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in >>> of type UnityEngine.UI.Text
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow of type UnityEngine.Transform
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow of type UnityEngine.LineRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow of type MultiTechStudio.EscapeGame.ArrowLine
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Arrow of type UnityEngine.EdgeCollider2D
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Head of type UnityEngine.Transform
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Head (1) of type UnityEngine.Transform
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Head (1) of type UnityEngine.SpriteRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in DebugUIProgressBar of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in DebugUIProgressBar of type UnityEngine.Rendering.UI.DebugUIHandlerProgressBar
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Find unity event methods in Text of type UnityEngine.RectTransform
@@ -4806,6 +4869,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for tips (1):
   - UnityEngine.UI.Image
 
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference MultiTechStudio.EscapeGame.ArrowLine for Arrow Neon
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for Arrow Neon (1):
+  - MultiTechStudio.EscapeGame.ArrowLine
+
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference MultiTechStudio.EscapeGame.LineColors for Arrow Neon
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for Arrow Neon (1):
+  - MultiTechStudio.EscapeGame.LineColors
+
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.UI.VerticalLayoutGroup for DebugUIVector2
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for DebugUIVector2 (1):
   - UnityEngine.UI.VerticalLayoutGroup
@@ -4965,6 +5036,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.UI.Text for >>>
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for >>> (1):
   - UnityEngine.UI.Text
+
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference MultiTechStudio.EscapeGame.ArrowLine for Arrow
+[Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for Arrow (1):
+  - MultiTechStudio.EscapeGame.ArrowLine
 
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference UnityEngine.Rendering.UI.DebugUIHandlerProgressBar for DebugUIProgressBar
 [Debug][OPS.OBF][OnAnalyse_Component_Prefabs] Found mono script reference in serialized properties for DebugUIProgressBar (1):

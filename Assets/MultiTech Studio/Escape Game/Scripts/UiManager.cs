@@ -379,7 +379,7 @@ namespace MultiTechStudio.EscapeGame
             PlayButtonClicked();
         }
 
-        /// <summary>通关结算页的「回主页」，同样算一次关卡结束，可以出插屏。</summary>
+        /// <summary>通关结算页的「回主页」，同样算一次旅途结束，可以出插屏。</summary>
         void MainMenuFromResultClicked()
         {
             TryShowLevelEndInterstitial();
@@ -479,7 +479,7 @@ namespace MultiTechStudio.EscapeGame
         private void LevelFailed()
         {
             if (levelManager != null && coinsRequiredText != null)
-                coinsRequiredText.text = $"{levelManager.coinsRequiredToRetry} 阳光币";
+                coinsRequiredText.text = $"{levelManager.coinsRequiredToRetry} 屿风币";
 
             if (retryByCoinsButton != null && levelManager != null)
                 retryByCoinsButton.interactable = coins >= levelManager.coinsRequiredToRetry;
@@ -657,7 +657,7 @@ namespace MultiTechStudio.EscapeGame
         {
             return difficulty switch
             {
-                LevelDifficulty.Easy => "散步",
+                LevelDifficulty.Easy => "静候",
                 LevelDifficulty.Medium => "慢行",
                 LevelDifficulty.Hard => "小挑战",
                 LevelDifficulty.VeryHard => "深呼吸",
@@ -665,11 +665,11 @@ namespace MultiTechStudio.EscapeGame
             };
         }
 
-        /// <summary>关卡场景名（与游戏「闲时轻玩治愈时光」的自然主题一致）</summary>
+        /// <summary>旅途场景名（与游戏「浅屿静候清风」的云海漫游主题一致）</summary>
         private static readonly string[] LevelSceneNames =
         {
-            "苔原", "晨雾", "暖石", "云坡", "静水", "风铃", "木栈", "晚霞",
-            "月堤", "松路", "软沙", "灯庭", "藤桥", "晴野", "归林", "炊烟"
+            "初汐", "晨汐", "栖屿坡", "浅沙湾", "镜汐湖", "风铃屿", "木屿栈", "晚霞湾",
+            "月汐堤", "松屿路", "软金沙", "灯屿庭", "藤屿桥", "晴屿野", "归屿林", "炊屿烟"
         };
 
         private static string GetLevelSceneName(int levelNumber)

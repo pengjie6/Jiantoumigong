@@ -92,7 +92,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 71b7a16d709ef49de9f874a61801620a, type: 2}
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -260,7 +260,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5fbbfc2027c660a469b224fa83d97461, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LineColors
-  mainMaterial: {fileID: 2100000, guid: 71b7a16d709ef49de9f874a61801620a, type: 2}
+  mainMaterial: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
   arrowLine: {fileID: 3165047031832252236}
   lineRenderer: {fileID: 5082995436284160792}
   spriteRenderers:

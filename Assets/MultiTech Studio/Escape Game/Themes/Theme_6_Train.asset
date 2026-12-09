@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 202820cf30e596044b6a26844fc2be1b, type: 3}
   m_Name: Theme_6_Train
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
-  themeName: "\u5C0F\u6162\u8F66"
+  themeName: "\u5C7F\u95F4\u5C0F\u8F66"
   themeIcon: {fileID: 21300000, guid: 8679de1ff40692545af9fb0630de65a1, type: 3}
   arrowPrefab: {fileID: 2259344479395838616, guid: 2c2caa779cd16144fa0d46702ab306bc, type: 3}
   haveDifferentColors: 1
