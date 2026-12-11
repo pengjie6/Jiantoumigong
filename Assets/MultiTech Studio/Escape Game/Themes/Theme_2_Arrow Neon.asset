@@ -12,16 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 202820cf30e596044b6a26844fc2be1b, type: 3}
   m_Name: Theme_2_Arrow Neon
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
-  themeName: "\u6668\u6C50"
+  themeName: "\u7EB8\u9E22\u00B7\u6D41\u971E"
   themeIcon: {fileID: 21300000, guid: d8c97177db845a54f9ab0057409151bd, type: 3}
   arrowPrefab: {fileID: 2259344479395838616, guid: e06af4b3465e34adaab7cb83982e88a3, type: 3}
   haveDifferentColors: 1
   colors:
-  - {r: 0.7200, g: 0.8200, b: 0.8600, a: 1}
-  - {r: 0.8600, g: 0.7800, b: 0.9000, a: 1}
-  - {r: 0.9800, g: 0.8600, b: 0.7200, a: 1}
-  - {r: 0.7800, g: 0.8800, b: 0.7800, a: 1}
-  - {r: 0.9200, g: 0.7400, b: 0.7200, a: 1}
+  - {r: 0.3600, g: 0.5500, b: 0.7000, a: 1}
+  - {r: 0.5500, g: 0.7200, b: 0.8400, a: 1}
+  - {r: 0.2800, g: 0.4400, b: 0.6000, a: 1}
+  - {r: 1.0000, g: 0.8200, b: 0.4800, a: 1}
+  - {r: 0.4400, g: 0.6200, b: 0.7600, a: 1}
   skyboxMaterial: {fileID: 2100000, guid: 6e5e95784de7ccd4c99eab82cdb77177, type: 2}
   gridIcon: {fileID: 0}
   background: {fileID: 0}

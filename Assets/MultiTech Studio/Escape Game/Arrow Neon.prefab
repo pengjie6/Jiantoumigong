@@ -15,7 +15,8 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
+
 --- !u!4 &617173993561840273
 Transform:
   m_ObjectHideFlags: 0
@@ -45,6 +46,7 @@ GameObject:
   - component: {fileID: 3165047031832252236}
   - component: {fileID: 4626317901100824174}
   - component: {fileID: 835043566318668251}
+  - component: {fileID: 8600000000000000008}
   m_Layer: 0
   m_Name: Arrow Neon
   m_TagString: Untagged
@@ -124,7 +126,7 @@ LineRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.4049991
+        value: 0.1
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -361,3 +363,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+
+--- !u!114 &8600000000000000008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2259344479395838616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0a485c614d64e7ea0178e4da20de361, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  kiteSprite: {fileID: 21300000, guid: 7187c665a08f46ee99396434bf97a910, type: 3}
+  kiteScale: 25
+  kiteZ: -1.1
+  rotateSpeed: 14

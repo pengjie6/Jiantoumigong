@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 728490424460972649}
   - component: {fileID: 7532521516916526632}
   - component: {fileID: 3620330977679871756}
+  - component: {fileID: 8600000000000000009}
   m_Layer: 0
   m_Name: Dot
   m_TagString: Untagged
@@ -28,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalScale: {x: 0.15, y: 0.15, z: 0.15}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -78,7 +79,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: -2413806693520163455, guid: 769b40c83c1304c4a84fc6daf55c5e5c, type: 3}
-  m_Color: {r: 0.38679248, g: 0.38679248, b: 0.38679248, a: 1}
+  m_Color: {r: 0.20, g: 0.30, b: 0.40, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -102,3 +103,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dot
   G: {x: 0, y: 0}
   occupant: {fileID: 0}
+--- !u!114 &8600000000000000009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5140966979886322386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a42c45baf3f94d13927ada776ba0c161, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DotHider
