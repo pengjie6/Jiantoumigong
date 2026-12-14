@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 202820cf30e596044b6a26844fc2be1b, type: 3}
   m_Name: Theme_1_Arrow
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
-  themeName: "\u7EB8\u9E22\u00B7\u521D\u66AE"
+  themeName: "\u5BFB\u8DEF\u00B7\u521D\u5173"
   themeIcon: {fileID: 21300000, guid: cc9307e8804a5d540b507cee1e72472d, type: 3}
   arrowPrefab: {fileID: 2259344479395838616, guid: 9489932407eea7a40856659d7ece79a2, type: 3}
   haveDifferentColors: 0
   colors: []
   skyboxMaterial: {fileID: 2100000, guid: 0d7adee466401d144be8d3e5d34ad803, type: 2}
   gridIcon: {fileID: -2413806693520163455, guid: 769b40c83c1304c4a84fc6daf55c5e5c, type: 3}
-  background: {fileID: 0}
+  background: {fileID: 21300000, guid: 9e760cdda8813a04bb06300dc93168f8, type: 3}
   price: 0

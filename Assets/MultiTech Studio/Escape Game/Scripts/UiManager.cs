@@ -455,7 +455,7 @@ namespace MultiTechStudio.EscapeGame
             Color difficultyColor = GetDifficultyColor(difficulty);
 
             if (levelNoText != null)
-                levelNoText.text = $"第 {levelNumber} 程 · {GetLevelSceneName(levelNumber)}";
+                levelNoText.text = $"第 {levelNumber} 关 · {GetLevelSceneName(levelNumber)}";
 
             if (levelDifficultyText != null)
             {
@@ -466,7 +466,7 @@ namespace MultiTechStudio.EscapeGame
                 if (parentImage != null) parentImage.color = difficultyColor;
             }
 
-            if (levelText != null) levelText.text = $"第 {levelNumber} 程";
+            if (levelText != null) levelText.text = $"第 {levelNumber} 关";
             if (difficultyText != null)
             {
                 difficultyText.text = difficultyString;
@@ -479,7 +479,7 @@ namespace MultiTechStudio.EscapeGame
         private void LevelFailed()
         {
             if (levelManager != null && coinsRequiredText != null)
-                coinsRequiredText.text = $"{levelManager.coinsRequiredToRetry} 纸鸢币";
+                coinsRequiredText.text = $"{levelManager.coinsRequiredToRetry} 罗盘币";
 
             if (retryByCoinsButton != null && levelManager != null)
                 retryByCoinsButton.interactable = coins >= levelManager.coinsRequiredToRetry;
@@ -657,19 +657,19 @@ namespace MultiTechStudio.EscapeGame
         {
             return difficulty switch
             {
-                LevelDifficulty.Easy => "徐风",
-                LevelDifficulty.Medium => "闲庭",
-                LevelDifficulty.Hard => "小追逐",
-                LevelDifficulty.VeryHard => "深呼吸",
-                _ => "随风走走"
+                LevelDifficulty.Easy => "坦途",
+                LevelDifficulty.Medium => "缓坡",
+                LevelDifficulty.Hard => "险径",
+                LevelDifficulty.VeryHard => "绝壁",
+                _ => "随缘探路"
             };
         }
 
-        /// <summary>旅途场景名（与游戏「晚风轻放纸鸢」的云海漫游主题一致）</summary>
+        /// <summary>旅途场景名（与游戏「闯过重关寻路」的古图寻路主题一致）</summary>
         private static readonly string[] LevelSceneNames =
         {
-            "纸鸢·初暮", "纸鸢·流霞", "栖云坡", "流云湾", "镜霞湖", "风铃谷", "木云栈", "落霞湾",
-            "月影堤", "松云径", "绒云坪", "灯芯庭", "藤云桥", "晴云野", "归云林", "炊烟暮"
+            "寻路·初关", "寻路·明关", "赤岩坡", "断崖湾", "铜镜湖", "风蚀谷", "古木栈", "落日隘",
+            "月牙堤", "松骨径", "荒草坪", "烽火庭", "藤索桥", "黄沙野", "归途林", "炊烟驿"
         };
 
         private static string GetLevelSceneName(int levelNumber)

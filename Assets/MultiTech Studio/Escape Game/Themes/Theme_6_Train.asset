@@ -12,17 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 202820cf30e596044b6a26844fc2be1b, type: 3}
   m_Name: Theme_6_Train
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
-  themeName: "\u7EB8\u9E22\u00B7\u4E91\u9E64"
+  themeName: "\u5BFB\u8DEF\u00B7\u9A7C\u5173"
   themeIcon: {fileID: 21300000, guid: 8679de1ff40692545af9fb0630de65a1, type: 3}
   arrowPrefab: {fileID: 2259344479395838616, guid: 2c2caa779cd16144fa0d46702ab306bc, type: 3}
   haveDifferentColors: 1
   colors:
-  - {r: 0.3600, g: 0.5800, b: 0.7200, a: 1}
-  - {r: 0.9600, g: 0.6000, b: 0.4400, a: 1}
-  - {r: 0.2600, g: 0.4400, b: 0.6000, a: 1}
-  - {r: 1.0000, g: 0.8400, b: 0.5600, a: 1}
-  - {r: 0.5200, g: 0.6800, b: 0.7800, a: 1}
-  - {r: 0.8000, g: 0.7200, b: 0.5800, a: 1}
+  - {r: 0.9500, g: 0.4500, b: 0.6200, a: 1}
+  - {r: 0.5500, g: 0.8200, b: 0.9800, a: 1}
+  - {r: 0.7500, g: 0.2800, b: 0.4800, a: 1}
+  - {r: 1.0000, g: 0.8800, b: 0.4500, a: 1}
+  - {r: 0.3600, g: 0.8100, b: 0.7600, a: 1}
+  - {r: 0.9600, g: 0.8200, b: 0.9000, a: 1}
   skyboxMaterial: {fileID: 2100000, guid: 0d7adee466401d144be8d3e5d34ad803, type: 2}
   gridIcon: {fileID: 21300000, guid: 659b6df5a0765634298127aa9e8af3c9, type: 3}
-  background: {fileID: 0}
+  background: {fileID: 21300000, guid: 9e760cdda8813a04bb06300dc93168f8, type: 3}
