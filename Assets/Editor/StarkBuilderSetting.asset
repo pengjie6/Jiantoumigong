@@ -52,7 +52,7 @@ MonoBehaviour:
   NativeWhiteListRegex:
   - com.bytedance.starksdk
   - _Backup~
-  _appId: tt634d15f0fd30c31b07
+  _appId: tt78d30e6ee6a261dd07
   version: 
   autoVersion: 0
   _webglPackagePath: D:\unitystudy\project\amg\tt-minigame\tt-minigame

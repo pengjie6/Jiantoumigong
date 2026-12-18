@@ -85,7 +85,11 @@ public class AdConfirm : MonoBehaviour
 
     private void Awake()
     {
-        if (instance != null && instance != this)
+        // 场景里（Main Screen 底下）预放的烘焙实例带父节点，不能让它接管静态 instance：
+        // 离开主页后 Main Screen 会被隐藏，Show() 再对它 SetActive(true) 时弹窗因父节点未激活
+        // 根本显示不出来（失败页/结算页点广告按钮就像没反应）。弹窗统一由 Show() 运行时从 Resources
+        // 创建的根节点实例负责，这个预放实例一旦被激活就直接销毁。
+        if (transform.parent != null)
         {
             Destroy(gameObject);
             return;
@@ -116,6 +120,10 @@ public class AdConfirm : MonoBehaviour
             OnAdError("广告服务未初始化");
             return;
         }
+        // 审核修复：调起原生激励视频前先收起确认弹窗。
+        // 原生广告层（半透明遮罩 + 视频容器）会盖住整个游戏画面，弹窗若还留在下面，
+        // 会被压暗并只露出被视频容器挡住的一块，看起来像「弹窗面板贴图没正确显示」。
+        this.gameObject.SetActive(false);
         AdManager.Instance.ShowRewardedVideoAd(OnAdWatched, OnAdError);
 #endif
     }
@@ -136,8 +144,15 @@ public class AdConfirm : MonoBehaviour
         {
             // 实例化 AdError
             GameObject adErrorInstance = Instantiate(adErrorPrefab, transform.position, Quaternion.identity);
-            // 1 秒后销毁实例
-            Destroy(adErrorInstance, 1.5f);
+            // 按失败原因设置提示文案：提前退出广告 vs 其他加载/展示失败
+            var toastText = adErrorInstance.GetComponentInChildren<Text>(true);
+            if (toastText != null)
+            {
+                bool notFinished = !string.IsNullOrEmpty(errorMessage) && errorMessage.Contains("未看完");
+                toastText.text = notFinished ? "广告未看完，无法获得奖励" : "广告暂时无法播放，请稍后重试";
+            }
+            // 1.5 秒后销毁实例
+            Destroy(adErrorInstance, 2f);
         }
         else
         {
