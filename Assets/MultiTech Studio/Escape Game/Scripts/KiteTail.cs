@@ -5,9 +5,13 @@ namespace MultiTechStudio.EscapeGame
 {
     /// <summary>
     /// 独立新增组件（不改任何现有脚本）：
-    /// 把一只纸鸢挂在本物体 LineRenderer 的尾部（第 0 个点）。
+    /// （旧版）在尾部挂装饰物；新主题已默认关闭，仅保留网格点压制。
     /// ArrowLine 每走一步都是"丢尾、头前伸"，线尾点随之沿路径前移，
     /// 本组件每帧把风筝贴到线尾上 → 点击后线走起来，风筝就像被拉着走。
+    ///
+    /// 寻迹冲破迷关换皮：新主题改为线头箭头，不再挂尾部风筝。
+    /// 新增 showKite 开关（默认 false），关闭时风筝不创建/不渲染，
+    /// 但网格点压制（SuppressGridDots）仍保留，玩法与颜色语义不变。
     ///
     /// 注意：本项目 LineRenderer 为世界空间模式（m_UseWorldSpace: 1），
     /// GetPosition 返回的坐标已是世界坐标，不能再做 TransformPoint（会二次变换导致风筝飞出线外）。
@@ -16,6 +20,8 @@ namespace MultiTechStudio.EscapeGame
     public class KiteTail : MonoBehaviour
     {
         [Header("Kite")]
+        [Tooltip("新主题默认关闭：不再显示尾部风筝，只保留网格点压制。")]
+        public bool showKite = false;             // 寻迹冲破迷关：默认不显示风筝
         public Sprite kiteSprite;                 // 留空则尝试 Resources.Load("Kite Tail")
         [Min(0.5f)] public float kiteScale = 12f; // 风筝宽度 = 线宽 × 该倍数（世界单位）
         public float kiteZ = -1.1f;               // 与线(z=-1)同层略靠前，保证完整可见
@@ -38,6 +44,8 @@ namespace MultiTechStudio.EscapeGame
             lr = GetComponent<LineRenderer>();
             if (lr == null) lr = GetComponentInParent<LineRenderer>();
             if (lr == null) lr = GetComponentInChildren<LineRenderer>();
+
+            if (!showKite) return; // 新主题：不创建风筝
 
             EnsureKite();
 
@@ -68,6 +76,8 @@ namespace MultiTechStudio.EscapeGame
         void LateUpdate()
         {
             SuppressGridDots();
+
+            if (!showKite) return; // 新主题：不渲染风筝（网格点压制已在上方执行）
 
             if (lr == null || kite == null) return;
             int n = lr.positionCount;

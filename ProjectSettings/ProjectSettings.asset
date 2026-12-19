@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: MultiTechStudio
-  productName: "\u665A\u98CE\u8F7B\u653E\u7EB8\u9E22"
+  productName: "\u5BFB\u8FF9\u51B2\u7834\u8FF7\u5173"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}

@@ -479,7 +479,7 @@ namespace MultiTechStudio.EscapeGame
         private void LevelFailed()
         {
             if (levelManager != null && coinsRequiredText != null)
-                coinsRequiredText.text = $"{levelManager.coinsRequiredToRetry} 纸鸢币";
+                coinsRequiredText.text = $"{levelManager.coinsRequiredToRetry} 萤石";
 
             if (retryByCoinsButton != null && levelManager != null)
                 retryByCoinsButton.interactable = coins >= levelManager.coinsRequiredToRetry;
@@ -657,19 +657,19 @@ namespace MultiTechStudio.EscapeGame
         {
             return difficulty switch
             {
-                LevelDifficulty.Easy => "徐风",
-                LevelDifficulty.Medium => "闲庭",
-                LevelDifficulty.Hard => "小追逐",
-                LevelDifficulty.VeryHard => "深呼吸",
-                _ => "随风走走"
+                LevelDifficulty.Easy => "轻踪",
+                LevelDifficulty.Medium => "幽径",
+                LevelDifficulty.Hard => "疾寻",
+                LevelDifficulty.VeryHard => "破关",
+                _ => "寻迹而行"
             };
         }
 
-        /// <summary>旅途场景名（与游戏「晚风轻放纸鸢」的云海漫游主题一致）</summary>
+        /// <summary>旅途场景名（与游戏「寻迹冲破迷关」的萤石夜径主题一致）</summary>
         private static readonly string[] LevelSceneNames =
         {
-            "纸鸢·初暮", "纸鸢·流霞", "栖云坡", "流云湾", "镜霞湖", "风铃谷", "木云栈", "落霞湾",
-            "月影堤", "松云径", "绒云坪", "灯芯庭", "藤云桥", "晴云野", "归云林", "炊烟暮"
+            "萤石·初辉", "萤石·流光", "苔石坡", "萤石径", "星砂湖", "风铃谷", "古木栈", "落星湾",
+            "月影堤", "松石径", "绒光坪", "灯芯庭", "藤石桥", "晴光野", "归石林", "暮灯径"
         };
 
         private static string GetLevelSceneName(int levelNumber)

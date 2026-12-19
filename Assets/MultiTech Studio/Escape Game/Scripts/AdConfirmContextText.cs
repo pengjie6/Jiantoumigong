@@ -8,7 +8,7 @@ namespace MultiTechStudio.EscapeGame
     /// 挂在 AdConfirm 弹窗根节点上，每次弹窗打开（OnEnable）时按当前所在界面切换标题和说明文案：
     ///   1) 关卡失败页「看广告复活」→ 复活文案；
     ///   2) 结算页「双倍领取」→ 双倍奖励文案；
-    ///   3) 主页「看广告领纸鸢币」→ 普通领取文案。
+    ///   3) 主页「看广告领萤石」→ 普通领取文案。
     /// 金币数量仍由 AdConfirm 自己写入，本组件只负责文案。
     /// </summary>
     [DisallowMultipleComponent]
@@ -20,8 +20,8 @@ namespace MultiTechStudio.EscapeGame
 
         private const string TitleDouble = "看广告领奖励";
         private const string TipsDouble = "观看视频广告即可领取双倍奖励";
-        private const string TitleHome = "看广告领纸鸢币";
-        private const string TipsHome = "观看视频广告即可领取纸鸢币";
+        private const string TitleHome = "看广告领萤石";
+        private const string TipsHome = "观看视频广告即可领取萤石";
         private const string TitleRevive = "看广告复活";
         private const string TipsRevive = "观看视频广告即可复活继续本程";
 

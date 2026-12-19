@@ -1,0 +1,176 @@
+================================================================================
+《寻迹冲破迷关》换皮变更清单
+日期：2026-12-18
+源工程：晚风轻放纸鸢（Q版精灵石径 / 深蓝夜色底 + 暖黄·青绿萤光）
+说明：未推送 git（全程未执行任何 git 命令）
+================================================================================
+
+【备份】
+  _Backup/寻迹冲破迷关_换皮前_20261218_142218/
+    - Assets（1084 文件）+ ProjectSettings（28 文件），共 106 MB
+    - 已排除 Library/、Library_old_unity6/、Temp/、Logs/、obj/（备份内无这些目录）
+
+【主题与目标】
+  寻迹冲破迷关 —— Q版精灵石径：彩色块 -> 圆润发光萤石精灵箭头；
+  底板 -> 夜色石径；UI -> 深色石板 + 描金边框；徽标 ->「寻迹冲破迷关」。
+
+【玩法/颜色语义保护（核心，均已验收 PASS）】
+  - 玩法箭头头 Triangle.png、路径条 Strips.png / Strips Round.png：字节不动。
+  - 各 Theme_*.asset 的 colors[]（箭头 tint 颜色种类与顺序，橙/绿/蓝/青等 5~6 色）：零改动。
+  - Circle.png（网格节点，参与 tint）：仅中性化处理，保持浅色可染色语义。
+  - 关卡 Level*.asset、Level Editor 数据、箭头方向/颜色对应关系：零改动。
+  - 结论：箭头颜色种类数与可辨识顺序与原一致，仅风格（圆润/描边/光晕）调整。
+
+【美术重绘（共 115 张，尺寸/alpha/张数全部保持原样）】
+  - Sprites 根目录 32 张（含确认后一并处理的 AdBadge.png、Arrow Left.Png、Arrow Right.Png）
+  - Sprites/UI 32 张、Sprites/Shop 8 张（金币/钱袋 -> 萤石灯笼/萤火瓶）、
+    Sprites/Snake 6 张、Sprites/Train 4 张 + Train/1 5 张
+  - AdSDK/Resources：logo.png（重绘为新名徽标）、ui_button_blue/brown、ui_coin、
+    ui_upgrades_frame、侧边栏底板、按钮、领取按钮、Tip_NoAd 等
+  - Plugins/ByteGame/.../Icons 7 张（仅换色，保留平台图标识别）
+  - 应用图标 = Sprites/icon.png（1024×1024，已重绘为新徽标）
+
+【文案 / 配置】
+  - productName：晚风轻放纸鸢 -> 寻迹冲破迷关（ProjectSettings.asset）
+  - project.config.json 的 projectname -> 寻迹冲破迷关
+    （注：tt-minigame/ 按禁令保持原样，未改动）
+  - Level Screen.unity 场景文本 18 条主题词替换（保留 \uXXXX 转义格式）：
+      拾翎袋->萤石囊   纸鸢币->萤石   暮空礼包->夜径礼包   徐风->寻迹
+      云翎->星砂       放鸢礼包->破关礼包   流云湾->萤石径   乘风放鸢->寻迹破关
+      云翎不足->星砂不足（含条第）
+    Level Editor.unity 无文本，未改动。
+
+【字节不动 / 零改动清单（验收 PASS）】
+  - ima1.png、ima2.png：逐字节不变
+  - 4 张 cbl 品牌图（晚风轻放纸鸢cbl / 浅屿静候清风cbl / 闲时轻玩治愈时光cbl /
+    雪落无声闯关600）：文件与引用逐字节不变，未处理（如需处理另行确认）
+  - Assets/OPS/（混淆器全套，111 文件）：diff = 0
+  - Fonts/（16 字体资源，68 文件）：diff = 0
+  - Plugins/ByteGame/ 除 Icons 外（160 文件）：diff = 0
+  - 音频（8 个）：diff = 0
+  - 全部 .cs（102 个）：diff = 0（含 UiManager.cs:668 注释旧名按禁令保留）
+  - 关卡数据（64 文件）、主题 asset（16 文件）：diff = 0
+  - 所有 .meta guid：diff = 0
+
+【旧名 grep 结论】
+  - 工程内（Assets/ProjectSettings/配置）「晚风轻放纸鸢」零残留。
+  - 豁免（按确认的"禁令优先"口径）：
+      1) tt-minigame/（明确要求不改动）
+      2) .cs 注释（UiManager.cs:668，禁止改 .cs）
+      3) 4 张 cbl 品牌图与其文件名（明确要求原样保留）
+      4) 历史备份目录 _backup/、_Backup/（非本次工程文件）
+
+【验收结果】
+  18 项检查全部 PASS（详见 _tools/verify_miguan.py 输出）：
+  张数/尺寸、字节不动清单、OPS/Fonts/ByteGame/音频/.cs/关卡/主题 diff、
+  productName、旧名残留、.meta guid。
+  效果总览：_tools/换皮最终效果总览.png
+
+【工具脚本（本次新增，位于 _tools/，非游戏运行资源）】
+  scan_miguan.py / reskin_miguan.py / apply_text_miguan.py / verify_miguan.py
+  （换皮引擎为纯 PIL 程序化实现，零积分、无外部素材、无水印）
+
+================================================================================
+追加（2026-12-18 14:45）—— 截图反馈修正：去风筝 + 主页控件主题化
+（用户本轮明确授权可改脚本；二次备份：_Backup/箭头风筝修正_换皮后_20261218_144600/）
+
+【图2 玩法箭头：去掉尾部风筝 + 保留线头箭头】
+  - 查明"风筝"来源：KiteTail.cs 组件每帧把 Kite Tail.png 挂到 LineRenderer 尾部(第0点)。
+  - 线头箭头(n-1点)本就是 Triangle.png 纯白三角，运行时 tint 成主题色，未改动。
+  - 改 KiteTail.cs：新增 public bool showKite = false（默认关）；Awake/LateUpdate 各加
+    `if (!showKite) return`，风筝不再创建/渲染。
+  - 关键：`SuppressGridDots()`（压制网格点、玩法必须）完整保留，且在 LateUpdate 里
+    先于 showKite 守卫执行 → 去风筝不影响网格点压制与玩法。
+  - 9 个引用该组件的 prefab（Arrow/Arrow Neon/Snake 1-3/Train/Train 1，含根目录两份）
+    均显式写入 `showKite: 0`，并已用项目 YAML 工具校验：无重复ID/悬空引用/父子互指问题。
+  - 未改 Triangle.png / Strips*（字节不动）、未改主题 colors[]、未改各 prefab 的
+    Head scale 与线宽（避免破坏原主题手感）。
+
+【图1 主页控件：重绘成主题专属造型】
+  - Setting.png（2048²）：深蓝石齿轮 + 暖黄描金齿 + 青绿萤石芯
+  - Play-button.png（554×254）：暖金萤石板 + 描金边 + 角落萤石嵌饰
+  - Levels-button.png（882×312）：深蓝石板 + 青绿描边 + 萤石嵌饰
+  - 均保持原尺寸/alpha；按钮文字为场景 Text 覆盖，未烧进贴图、未改动。
+  - 未动 line.png（实为网格连接线，非菜单图标）、start.png（星星/开关底，7处引用）等
+    定位不确定的贴图，避免误改。
+
+【本轮 diff 变化说明】
+  - 全部 .cs 中，仅 KiteTail.cs 有改动（用户本轮授权），其余 101 个 .cs 仍为零改动。
+  - 旧名 grep 的工程内零残留结论不变；新增豁免：变更清单文档本身（记录用，非文案）。
+  - 验收：换皮 18 项仍全 PASS（无回归）；去风筝/网格压制专项 7 项全 PASS。
+
+================================================================================
+追加（2026-12-18 14:55）—— 截图反馈2：文字清晰度 + 按钮旧图标
+（用户授权文案字符串可改；备份：_Backup/文字清晰与图标修正_换皮后_20261218_145500/）
+
+【问题1：文字不够清晰 —— 已修】
+  - 根因：运行时关卡名"第 1 程 · 纸鸢·初暮"来自 UiManager.cs 的 LevelSceneNames 数组
+    （场景静态文本只是初值，运行时被覆盖），且该文本组件 levelNoText(fileID 1305344961)
+    颜色是深棕 m_fontColor{0.3,0.25,0.2}/rgba0xff33404c，压在深蓝石板上几乎看不清。
+  - 修复：
+    1) 场景 levelNoText 颜色 -> 亮金 m_fontColor{1,0.95,0.78} / fontColor32 rgba 0xFFCCEBFF。
+    2) UiManager.cs LevelSceneNames 16 个旧名 -> 萤石石径主题名
+       （萤石·初辉/流光、苔石坡、萤石径、星砂湖、风铃谷…暮灯径），数量与顺序不变。
+    3) UiManager.cs 难度名 -> 轻踪/幽径/疾寻/破关/寻迹而行；失败页"... 纸鸢币" -> "... 萤石"。
+    4) AdConfirmContextText.cs 弹窗文案"看广告领纸鸢币"等 -> "看广告领萤石"等。
+  - 均为文案字符串（用户"文案字符串除外"授权范围），不改任何玩法逻辑。
+
+【问题2：下面按钮和上一版一样 —— 已修】
+  - 根因：Button_Battle 的子节点 Icon 用 Icon Arrow Black.png，上一轮只按色相换色、
+    保留了纸鸢图案 -> 截图里"米黄底+青绿纸鸢"，看着还是旧版。
+  - 修复：Icon Arrow Black.png 重绘为深蓝石底板+描金双框+双色萤石晶核(暖黄/青绿)
+    +四角萤光点，去净纸鸢；尺寸 1024² 不变；与徽标风格统一。
+  - Play-button.png 保持上一轮的暖金萤石板+描金+萤石嵌饰（已主题化）。
+
+【本轮改动文件】
+  - Assets/MultiTech Studio/Escape Game/Scene/Level Screen.unity（levelNoText 颜色）
+  - Assets/MultiTech Studio/Escape Game/Scripts/UiManager.cs（关卡名/难度名/失败页文案）
+  - Assets/AdSDK/Scripts/AdConfirmContextText.cs（弹窗文案）
+  - Assets/MultiTech Studio/Escape Game/Scripts/KiteTail.cs（清理注释旧词）
+  - Assets/MultiTech Studio/Escape Game/Sprites/Icon Arrow Black.png（去纸鸢重绘）
+  - 已授权改动的 .cs 共 3 个：KiteTail / UiManager / AdConfirmContextText；其余 .cs 零改动。
+
+【验收】
+  - 场景 YAML 校验 PASS（dup/yaml_bad/dangling/parentChildBad 全 0）。
+  - 换皮 18 项重跑全 PASS（无回归）；旧主题词(纸鸢/初暮/流云湾/徐风/闲庭/晚风轻放)
+    全工程零残留(排除缓存/备份/tt-minigame/豁免文档)。
+  - 效果模拟：_tools/修复后按钮模拟.png
+
+================================================================================
+追加（2026-12-18 15:04）—— 截图反馈3：寻迹破关按钮底图仍为上一版暖金
+  - 根因：上一轮重绘 Play-button.png 时保留了暖金主体，与旧版几乎无差别。
+  - 修复：底图改为主题定义的"深色石板+描金边框"——深蓝夜色渐变石板 + 描金双框
+    + 左暖黄/右青绿萤石嵌饰；保留原 alpha 轮廓与尺寸 554×254。
+    白字"寻迹破关"压深蓝底，对比度更高。
+  - 旧暖金版已留档：_Backup/文字清晰与图标修正_换皮后_20261218_145500/Sprites/
+    Play-button_暖金版.png（如需回退）。
+  - 验收：尺寸一致；换皮 18 项重跑全 PASS（无回归）。未推送 git。
+
+
+================================================================================
+追加（2026-12-18 15:07）—— 截图反馈4：金币数量文本看不清
+  - 根因：金币条文本 Text_Value(fileID 5275359738766916066) 深棕色压在暖金底图上；
+    底图 coin-panl.png 仍是上一版暖金风格。
+  - 修复：文本颜色 -> 亮金(m_fontColor{1,0.95,0.78}/rgba 0xFFCCEBFF)；
+    coin-panl.png 底图 -> 深蓝夜色石板+描金双框+右萤石嵌饰（保原 alpha/尺寸 324×90）。
+  - 旧底图留档 _Backup/金币文本修正_20261218_150600/。
+  - 验收：场景 YAML PASS；换皮 18 项全 PASS；未推送 git。
+
+================================================================================
+追加（2026-12-18 15:10）—— 截图反馈5：玩法看不到箭头方向
+  - 根因（两层）：
+    1) 承载线头三角的 Head 物体在全部 9 个箭头 prefab 里 m_IsActive: 0（禁用），
+       之前一直靠 KiteTail 风筝指示方向掩盖了这一点；去风筝后线头不渲染 → 无方向。
+    2) 当前主题 Theme_1_Arrow 的 colors 数组为空，LineColors 取色中断（守卫被注释），
+       头三角保持 prefab 初始黑色，在深蓝夜色底上不可见。
+  - 修复：
+    1) 9 个 prefab 的 Head m_IsActive 0->1（线头三角恢复渲染，位置/朝向仍由
+       ArrowLine.UpdateHeadFromLR/AtPathEnd 驱动，玩法逻辑不变）。
+    2) Arrow/Arrow Neon(共4文件) 的 Head(1) SpriteRenderer m_Color 黑->白：
+       当前主题下白三角在深蓝底清晰可见；有色主题运行时 tint 白×色=主题色，语义不变。
+       Snake/Train 头本为白色，未改动。
+  - 备份：_Backup/箭头Head激活_20261218_1509/。
+  - 验收：6 个 prefab YAML 全 PASS；换皮 18 项全 PASS；未推送 git。
+================================================================================
+全程未推送 git。
+================================================================================

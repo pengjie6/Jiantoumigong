@@ -15,7 +15,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 
 --- !u!4 &617173993561840273
 Transform:
@@ -606,6 +606,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   kiteSprite: {fileID: 21300000, guid: 7187c665a08f46ee99396434bf97a910, type: 3}
+  showKite: 0
   kiteScale: 25
   kiteZ: -1.1
   rotateSpeed: 14
